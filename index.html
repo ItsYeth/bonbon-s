@@ -1,0 +1,598 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <!-- Website settings -->
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+          content="Bonbon's Coffee and Pastries.">
+
+    <title>Bonbon's | Coffee & Pastries</title>
+
+    <!-- Connect CSS -->
+    <link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body>
+
+    <!-- ======================
+         HEADER / NAVIGATION
+    ======================= -->
+
+    <header class="navbar">
+
+        <a href="#home" class="logo">
+            <img src="images/logo.jpg"
+                 alt="Bonbon's logo">
+        </a>
+
+        <nav class="nav-links" id="navLinks">
+
+            <a href="#home">Home</a>
+
+            <a href="#about">About</a>
+
+            <a href="#menu">Menu</a>
+
+            <a href="#events">Events</a>
+
+            <a href="#contact">Contact</a>
+
+            <a href="#booking" class="nav-button">
+                Book Now
+            </a>
+
+        </nav>
+
+        <button
+            class="menu-toggle"
+            id="menuToggle"
+            aria-label="Open navigation"
+            aria-expanded="false">
+
+            ☰
+
+        </button>
+
+    </header>
+
+
+    <!-- ======================
+         MAIN CONTENT
+    ======================= -->
+
+    <main>
+
+        <!-- HERO SECTION -->
+
+        <section class="hero" id="home">
+
+            <div class="hero-content">
+
+                <p class="subtitle">
+                    EST. 2020 • COFFEE & PASTRIES
+                </p>
+
+                <h1>
+                    A Little Happiness
+                    in Every Sip.
+                </h1>
+
+                <p>
+                    Discover your favorite coffee,
+                    refreshing drinks, and delicious
+                    treats at Bonbon's.
+                </p>
+
+                <a href="#menu" class="primary-button">
+                    Explore Our Menu
+                </a>
+
+            </div>
+
+            <div class="hero-image">
+
+                <img src="images/hero.jpg"
+                     alt="Bonbon's signature coffee">
+
+            </div>
+
+        </section>
+
+
+        <!-- ABOUT SECTION -->
+
+        <section class="about" id="about">
+
+            <div class="about-image">
+
+                <img src="images/about.jpg"
+                     alt="Bonbon's coffee and pastries">
+
+            </div>
+
+            <div class="about-content">
+
+                <p class="subtitle">
+                    OUR STORY
+                </p>
+
+                <h2>
+                    Made with Love Since 2020.
+                </h2>
+
+                <p>
+                    Bonbon's is a coffee and pastry
+                    business built around good drinks,
+                    delicious treats, and meaningful
+                    moments shared with family and friends.
+                </p>
+
+                <p>
+                    Every cup is an opportunity
+                    to make someone's day better.
+                </p>
+
+                <a href="#contact" class="primary-button">
+                    Get in Touch
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <!-- MENU SECTION -->
+
+        <section class="menu" id="menu">
+
+            <div class="section-heading">
+
+                <p class="subtitle">
+                    WHAT WE OFFER
+                </p>
+
+                <h2>Our Menu</h2>
+
+                <p>
+                    Find your next favorite drink
+                    and treat.
+                </p>
+
+            </div>
+
+
+<div class="menu-grid">
+
+    <button type="button" class="menu-card" data-modal="modal-coffee">
+        <img src="images/coffee.jpg" alt="Coffee">
+        <div class="menu-info">
+            <h3>Coffee</h3>
+            <span>View Menu →</span>
+        </div>
+    </button>
+
+    <button type="button" class="menu-card" data-modal="modal-soda">
+        <img src="images/soda.jpg" alt="Dirty Soda">
+        <div class="menu-info">
+            <h3>Dirty Soda</h3>
+            <span>View Menu →</span>
+        </div>
+    </button>
+
+    <button type="button" class="menu-card" data-modal="modal-tea">
+        <img src="images/tea.jpg" alt="Tea">
+        <div class="menu-info">
+            <h3>Tea</h3>
+            <span>View Menu →</span>
+        </div>
+    </button>
+
+    <button type="button" class="menu-card" data-modal="modal-noncoffee">
+        <img src="images/noncoffee.jpg" alt="Non-Coffee drinks">
+        <div class="menu-info">
+            <h3>Non-Coffee</h3>
+            <span>View Menu →</span>
+        </div>
+    </button>
+
+    <button type="button" class="menu-card" data-modal="modal-frappe">
+        <img src="images/frappe.jpg" alt="Frappe">
+        <div class="menu-info">
+            <h3>Frappe</h3>
+            <span>View Menu →</span>
+        </div>
+    </button>
+
+
+</div>
+
+
+<!-- MENU POPUPS -->
+
+<dialog class="menu-modal" id="modal-coffee">
+    <button type="button" class="modal-close" aria-label="Close menu">✕</button>
+    <h3>Coffee</h3>
+    <table class="menu-table">
+        <thead>
+            <tr><th></th><th>Hot</th><th>16oz</th><th>22oz</th></tr>
+        </thead>
+        <tbody>
+            <tr><td>Honey Americano</td><td>₱150</td><td>₱120</td><td>₱130</td></tr>
+            <tr><td>Americano Latte</td><td>₱150</td><td>₱120</td><td>₱130</td></tr>
+            <tr><td>Pappuccino</td><td>₱150</td><td>₱120</td><td>₱130</td></tr>
+            <tr><td>Bailey Latte</td><td>₱150</td><td>₱120</td><td>₱130</td></tr>
+            <tr><td>Caramel Macchiato</td><td>₱150</td><td>₱120</td><td>₱130</td></tr>
+            <tr><td>Mocha Latte</td><td>₱150</td><td>₱120</td><td>₱130</td></tr>
+            <tr><td>Salted Caramel</td><td>₱150</td><td>₱120</td><td>₱130</td></tr>
+            <tr><td>Banana Latte</td><td>₱150</td><td>₱120</td><td>₱130</td></tr>
+            <tr><td>Brookie Latte</td><td>₱150</td><td>₱120</td><td>₱130</td></tr>
+        </tbody>
+    </table>
+</dialog>
+
+<dialog class="menu-modal" id="modal-soda">
+    <button type="button" class="modal-close" aria-label="Close menu">✕</button>
+    <h3>Dirty Soda</h3>
+    <table class="menu-table">
+        <thead>
+            <tr><th></th><th>16oz</th><th>22oz</th></tr>
+        </thead>
+        <tbody>
+            <tr><td>Lychee</td><td>₱120</td><td>₱130</td></tr>
+            <tr><td>Passion Fruit</td><td>₱120</td><td>₱130</td></tr>
+            <tr><td>Banana Soda</td><td>₱120</td><td>₱130</td></tr>
+            <tr><td>Strawberry</td><td>₱120</td><td>₱130</td></tr>
+            <tr><td>Watermelon Bomb</td><td>₱120</td><td>₱130</td></tr>
+            <tr><td>Green Apple</td><td>₱120</td><td>₱130</td></tr>
+            <tr><td>Blue Lemonade</td><td>₱120</td><td>₱130</td></tr>
+            <tr><td>Blueberry</td><td>₱120</td><td>₱130</td></tr>
+        </tbody>
+    </table>
+</dialog>
+
+<dialog class="menu-modal" id="modal-tea">
+    <button type="button" class="modal-close" aria-label="Close menu">✕</button>
+    <h3>Tea</h3>
+    <table class="menu-table">
+        <thead>
+            <tr><th></th><th>16oz</th><th>22oz</th></tr>
+        </thead>
+        <tbody>
+            <tr><td>Lychee Fruit Tea</td><td>₱120</td><td>₱130</td></tr>
+            <tr><td>Passion Fruit Tea</td><td>₱120</td><td>₱130</td></tr>
+            <tr><td>Thai Milktea</td><td>₱120</td><td>₱130</td></tr>
+        </tbody>
+    </table>
+</dialog>
+
+<dialog class="menu-modal" id="modal-noncoffee">
+    <button type="button" class="modal-close" aria-label="Close menu">✕</button>
+    <h3>Non-Coffee</h3>
+    <table class="menu-table">
+        <thead>
+            <tr><th></th><th>22oz</th></tr>
+        </thead>
+        <tbody>
+            <tr><td>Matcha Latte</td><td>₱180</td></tr>
+            <tr><td>Ube Latte</td><td>₱130</td></tr>
+            <tr><td>Blueberry Cream Cheese</td><td>₱200</td></tr>
+            <tr><td>Strawberry Cream Cheese</td><td>₱200</td></tr>
+        </tbody>
+    </table>
+</dialog>
+
+<dialog class="menu-modal" id="modal-frappe">
+    <button type="button" class="modal-close" aria-label="Close menu">✕</button>
+    <h3>Frappe</h3>
+    <table class="menu-table">
+        <thead>
+            <tr><th></th><th>22oz</th></tr>
+        </thead>
+        <tbody>
+            <tr><td>Blueberry Cream Cheese Frappe</td><td>₱240</td></tr>
+            <tr><td>Strawberry Cream Cheese Frappe</td><td>₱200</td></tr>
+            <tr><td>Java Bean</td><td>₱190</td></tr>
+            <tr><td>Matcha</td><td>₱190</td></tr>
+            <tr><td>Blueberry Matcha</td><td>₱190</td></tr>
+            <tr><td>Strawberry Matcha</td><td>₱190</td></tr>
+            <tr><td>Ube Frappe</td><td>₱180</td></tr>
+            <tr><td>Banana Frappe</td><td>₱180</td></tr>
+            <tr><td>Cookies &amp; Cream</td><td>₱180</td></tr>
+            <tr><td>Caramel Frappe</td><td>₱180</td></tr>
+            <tr><td>Salted Caramel Frappe</td><td>₱180</td></tr>
+        </tbody>
+    </table>
+</dialog>
+
+
+
+</section>
+        <!-- EVENT PACKAGES -->
+
+        <section class="events" id="events">
+
+            <div class="section-heading">
+
+                <p class="subtitle">
+                    SPECIAL OCCASIONS
+                </p>
+
+                <h2>Celebrate with Bonbon's</h2>
+
+                <p>
+                    Make your celebrations sweeter
+                    with our event packages.
+                </p>
+
+            </div>
+
+
+            <div class="package-grid">
+
+                <div class="package-card">
+
+                    <h3>Package A</h3>
+
+                    <p>
+                        Enter package details here.
+                    </p>
+
+                    <h2>₱____</h2>
+
+                    <a href="tel:+639165354211">
+                        Call to Book
+                    </a>
+
+                </div>
+
+
+                <div class="package-card">
+
+                    <h3>Package B</h3>
+
+                    <p>
+                        Enter package details here.
+                    </p>
+
+                    <h2>₱____</h2>
+
+                    <a href="tel:+639165354211">
+                        Call to Book
+                    </a>
+
+                </div>
+
+
+                <div class="package-card">
+
+                    <h3>Package C</h3>
+
+                    <p>
+                        Enter package details here.
+                    </p>
+
+                    <h2>₱____</h2>
+
+                    <a href="tel:+639165354211">
+                        Call to Book
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- LOCATION -->
+
+        <section class="location" id="contact">
+
+            <div class="location-content">
+
+                <p class="subtitle">
+                    COME VISIT US
+                </p>
+
+                <h2>Find Bonbon's</h2>
+
+                <h3>#25D Summit Circle Bayanan 1772</h3>
+
+                <p>
+                    Enter your complete shop address.
+                </p>
+
+
+                <h3>Opening Hours</h3>
+
+                <p>
+                    5pm - 11pm
+                </p>
+
+
+                <h3>Contact Information</h3>
+
+                <p>
+                    +63 916 535 4211
+                </p>
+
+
+                <a
+                    href="https://www.google.com/maps/dir//''/data=!4m7!4m6!1m1!4e2!1m2!1m1!1s0x3397d10034d635a1:0x4f23780eb81a1c5c!3e0?g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAMYASAF"
+                    target="_blank"
+                    rel="noopener">
+
+                    Get Directions
+
+                </a>
+
+            </div>
+
+
+            <div class="map">
+                <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d483.0457988542293!2d121.04595290701802!3d14.406030200000005!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3397d10034d635a1%3A0x4f23780eb81a1c5c!2sBon%20bons!5e0!3m2!1sen!2sph!4v1796928708236!5m2!1sen!2sph"
+                width="100%"
+                height="350"
+                style="border:0;"
+                allowfullscreen
+                loading="lazy"
+                referrerpolicy="strict-origin-when-cross-origin"
+            title="Bonbon's shop location map">
+    </iframe>
+</div>
+
+            </div>
+
+        </section>
+
+
+        <!-- BOOKING FORM -->
+
+        <section class="booking" id="booking">
+
+            <div class="section-heading">
+
+                <p class="subtitle">
+                    LET'S MAKE IT SPECIAL
+                </p>
+
+                <h2>Send a Booking Inquiry</h2>
+
+                <p>
+                    Tell us about your event.
+                </p>
+
+            </div>
+
+
+            <form id="bookingForm">
+
+                <input
+                    type="text"
+                    id="customerName"
+                    placeholder="Your Name"
+                    required>
+
+
+                <input
+                    type="tel"
+                    id="customerPhone"
+                    placeholder="Your Contact Number"
+                    required>
+
+
+                <select id="packageChoice" required>
+
+                    <option value="">
+                        Choose a Package
+                    </option>
+
+                    <option value="Package A">
+                        Package A
+                    </option>
+
+                    <option value="Package B">
+                        Package B
+                    </option>
+
+                    <option value="Package C">
+                        Package C
+                    </option>
+
+                </select>
+
+
+                <textarea
+                    id="eventDetails"
+                    placeholder="Tell us about your event"
+                    required>
+                </textarea>
+
+
+                <button type="submit">
+                    Send Inquiry via WhatsApp
+                </button>
+
+            </form>
+
+        </section>
+
+
+        <!-- SOCIAL MEDIA -->
+
+        <section class="social">
+
+            <h2>Follow Bonbon's</h2>
+
+            <p>
+                Stay updated with our latest
+                drinks, pastries, and promotions.
+            </p>
+
+
+            <div class="social-links">
+
+                <a href="https://www.facebook.com/BonbonsBakeshop"
+                   target="_blank"
+                   rel="noopener">
+
+                    Facebook
+
+                </a>
+
+
+                <a href="https://www.instagram.com/bonsbakeshop"
+                   target="_blank"
+                   rel="noopener">
+
+                    Instagram
+
+                </a>
+
+
+                <a href="https://www.tiktok.com/@bonbonsbakeshop"
+                   target="_blank"
+                   rel="noopener">
+
+                    TikTok
+
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- ======================
+         FOOTER
+    ======================= -->
+
+    <footer>
+
+        <p>
+            © <span id="year"></span>
+            Bonbon's. All Rights Reserved. v.1
+        </p>
+
+    </footer>
+
+
+    <!-- CONNECT JAVASCRIPT -->
+
+    <script src="js/script.js"></script>
+
+</body>
+
+</html>

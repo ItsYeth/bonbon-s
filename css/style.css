@@ -1,0 +1,661 @@
+
+/* =========================
+   1. GLOBAL STYLING
+========================= */
+
+:root {
+    --primary: #144520;
+    --primary-dark: #0D3519;
+    --white: #FFFFFF;
+    --cream: #F7F6F0;
+    --text: #252B24;
+    --muted: #777777;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: var(--cream);
+    color: var(--text);
+    line-height: 1.6;
+}
+
+img {
+    width: 100%;
+    display: block;
+    object-fit: cover;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+section {
+    padding: 90px 8%;
+}
+
+h1, h2, h3 {
+    line-height: 1.2;
+}
+
+
+/* =========================
+   2. NAVIGATION
+========================= */
+
+.navbar {
+    background-color: var(--primary);
+    color: var(--white);
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 15px 8%;
+
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.logo img {
+    width: 180px;
+    height: 70px;
+
+    object-fit: cover;
+    object-position: center;
+
+    display: block;
+}
+
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.nav-links a {
+    color: var(--white);
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    opacity: 0.7;
+}
+
+.nav-button {
+    background-color: var(--white);
+    color: var(--primary) !important;
+    padding: 10px 20px;
+    border-radius: 4px;
+}
+
+.menu-toggle {
+    display: none;
+    background: none;
+    border: none;
+    color: white;
+    font-size: 26px;
+    cursor: pointer;
+}
+
+
+/* =========================
+   3. HERO
+========================= */
+
+.hero {
+    background-color: var(--primary);
+    color: var(--white);
+
+    min-height: 600px;
+
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+
+    align-items: center;
+    gap: 50px;
+}
+
+.hero-content h1 {
+    font-size: clamp(40px, 5vw, 65px);
+    margin: 20px 0;
+}
+
+.hero-content p {
+    color: #E2E9E1;
+    margin-bottom: 25px;
+}
+
+.subtitle {
+    color: #B8D0B8;
+    font-size: 13px;
+    letter-spacing: 3px;
+    font-weight: bold;
+}
+
+
+.hero-image {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.hero-image img {
+    width: 100%;
+    height: auto;
+    max-height: 550px;
+
+    object-fit: contain;
+
+    border-radius: 50px;
+}
+
+
+.primary-button {
+    display: inline-block;
+
+    background-color: var(--white);
+    color: var(--primary);
+
+    padding: 14px 25px;
+
+    border-radius: 3px;
+    font-weight: bold;
+
+    transition: 0.3s;
+}
+
+.primary-button:hover {
+    background-color: #DCE6D9;
+    transform: translateY(-3px);
+}
+
+
+/* =========================
+   4. ABOUT
+========================= */
+
+.about {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+    align-items: center;
+}
+
+.about-image img {
+    height: 430px;
+    border-radius: 5px;
+}
+
+.about-content h2 {
+    font-size: 42px;
+    color: var(--primary);
+    margin: 15px 0;
+}
+
+.about-content p {
+    margin-bottom: 20px;
+    color: var(--muted);
+}
+
+
+
+/* =========================
+   5. MENU
+========================= */
+
+.menu {
+    background-color: var(--primary);
+    color: var(--white);
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.section-heading h2 {
+    font-size: 42px;
+    margin: 15px 0;
+}
+
+.section-heading p {
+    color: var(--muted);
+}
+
+.menu .section-heading p {
+    color: #D5E0D4;
+}
+
+.menu-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    align-items: start;
+}
+
+
+/* ---------- MENU CARDS ---------- */
+
+.menu-card {
+    display: block;
+    width: 100%;
+    padding: 0;
+    border: none;
+    text-align: left;
+    font: inherit;
+    cursor: pointer;
+
+    background-color: var(--white);
+    color: var(--text);
+    border-radius: 5px;
+    overflow: hidden;
+    transition: 0.3s;
+}
+
+.menu-card:hover {
+    transform: translateY(-7px);
+}
+
+.menu-card img {
+    height: 220px;
+}
+
+.menu-info {
+    padding: 20px;
+}
+
+.menu-info h3 {
+    color: var(--primary);
+    font-size: 23px;
+}
+
+.menu-info span {
+    display: block;
+    margin-top: 12px;
+    font-weight: bold;
+    color: var(--primary);
+}
+
+.menu-card:hover .menu-info span {
+    text-decoration: underline;
+}
+
+
+/* ---------- PRICE TABLE ---------- */
+
+.menu-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 15px;
+}
+
+.menu-table th {
+    color: var(--muted);
+    font-size: 12px;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    text-align: right;
+    padding-bottom: 8px;
+}
+
+.menu-table td {
+    padding: 8px 0;
+    border-bottom: 1px solid #ECECE4;
+}
+
+.menu-table td:first-child {
+    text-align: left;
+    padding-right: 10px;
+}
+
+.menu-table td:not(:first-child) {
+    text-align: right;
+    font-weight: bold;
+    color: var(--primary);
+    white-space: nowrap;
+    padding-left: 12px;
+}
+
+.menu-table tr:last-child td {
+    border-bottom: none;
+}
+
+
+/* ---------- POPUP ---------- */
+
+.menu-modal {
+    border: none;
+    border-radius: 8px;
+    padding: 30px;
+    margin: auto;
+    width: min(480px, 92%);
+    max-height: 85vh;
+    color: var(--text);
+    background-color: var(--white);
+}
+
+.menu-modal::backdrop {
+    background: rgba(0, 0, 0, 0.65);
+}
+
+.menu-modal h3 {
+    color: var(--primary);
+    font-size: 26px;
+    margin-bottom: 15px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid var(--primary);
+}
+
+.modal-close {
+    position: absolute;
+    top: 12px;
+    right: 14px;
+    background: none;
+    border: none;
+    font-size: 22px;
+    color: var(--muted);
+    cursor: pointer;
+}
+
+.modal-close:hover {
+    color: var(--primary);
+}
+
+body:has(dialog[open]) {
+    overflow: hidden;
+}
+
+/* =========================
+   6. EVENTS
+========================= */
+
+.events {
+    background-color: var(--cream);
+}
+
+.package-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.package-card {
+    background-color: white;
+    padding: 35px 25px;
+    text-align: center;
+    border: 1px solid #E3E3DC;
+    border-radius: 5px;
+}
+
+.package-card h3 {
+    color: var(--primary);
+    font-size: 25px;
+}
+
+.package-card h2 {
+    color: var(--primary);
+    margin: 20px 0;
+}
+
+.package-card p {
+    color: var(--muted);
+}
+
+.package-card a {
+    display: inline-block;
+    background-color: var(--primary);
+    color: white;
+    padding: 12px 20px;
+    margin-top: 15px;
+}
+
+
+
+/* =========================
+   7. LOCATION
+========================= */
+
+.location {
+    background-color: var(--primary);
+    color: var(--white);
+
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    align-items: center;
+}
+
+.location-content h2 {
+    font-size: 40px;
+    color: var(--white);
+    margin: 15px 0;
+}
+
+.location-content h3 {
+    margin-top: 20px;
+    color: #B8D0B8;
+}
+
+.location-content p {
+    color: #E2E9E1;
+}
+
+.location-content a {
+    display: inline-block;
+    margin-top: 25px;
+    background-color: var(--white);
+    color: var(--primary);
+    font-weight: bold;
+    padding: 13px 22px;
+    border-radius: 3px;
+    transition: 0.3s;
+}
+
+.location-content a:hover {
+    background-color: #DCE6D9;
+    transform: translateY(-3px);
+}
+
+.map iframe {
+    width: 100%;
+    min-height: 350px;
+    border: 0;
+    border-radius: 5px;
+}
+
+
+/* =========================
+   9. BOOKING FORM
+========================= */
+
+.booking {
+    background-color: var(--cream);
+}
+
+#bookingForm {
+    max-width: 600px;
+    margin: auto;
+
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+#bookingForm input,
+#bookingForm select,
+#bookingForm textarea {
+    padding: 15px;
+    border: 1px solid #cccccc;
+    border-radius: 4px;
+    font: inherit;
+    width: 100%;
+}
+
+#bookingForm textarea {
+    min-height: 120px;
+    resize: vertical;
+}
+
+#bookingForm button {
+    background-color: var(--primary);
+    color: white;
+    border: none;
+    padding: 15px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+#bookingForm button:hover {
+    background-color: var(--primary-dark);
+}
+
+
+/* =========================
+   10. SOCIAL MEDIA
+========================= */
+
+.social {
+    background-color: var(--primary-dark);
+    color: white;
+    text-align: center;
+}
+
+.social h2 {
+    font-size: 38px;
+    margin-bottom: 15px;
+}
+
+.social p {
+    color: #D5E0D4;
+    margin-bottom: 25px;
+}
+
+.social-links a {
+    display: inline-block;
+    border: 1px solid white;
+    color: white;
+    padding: 10px 20px;
+    margin: 5px;
+    transition: 0.3s;
+}
+
+.social-links a:hover {
+    background-color: white;
+    color: var(--primary);
+}
+
+/* =========================
+   11. FOOTER
+========================= */
+
+footer {
+    background-color: #092B13;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+
+/* =========================
+   12. RESPONSIVE DESIGN
+========================= */
+
+@media (max-width: 768px) {
+
+    section {
+        padding: 60px 6%;
+    }
+
+    .navbar {
+        padding: 18px 6%;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .nav-links {
+        display: none;
+
+        position: absolute;
+        top: 100%;
+        left: 0;
+
+        width: 100%;
+
+        background-color: var(--primary);
+
+        flex-direction: column;
+        padding: 25px;
+    }
+
+    .nav-links.active {
+        display: flex;
+    }
+
+    .hero,
+    .about,
+    .location {
+        grid-template-columns: 1fr;
+    }
+
+    .hero {
+        padding: 60px 6%;
+    }
+
+    .hero-image img,
+    .about-image img {
+        height: 300px;
+    }
+
+    .menu-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .package-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .gallery-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+@media (max-width: 480px) {
+
+    .menu-grid,
+    .gallery-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .section-heading h2 {
+        font-size: 32px;
+    }
+
+    .hero-content h1 {
+        font-size: 36px;
+    }
+
+}
+@media (max-width: 480px) {
+    .menu-grid {
+        grid-template-columns: 1fr;
+    }
+}
